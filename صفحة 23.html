@@ -1,0 +1,1587 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 3: Sports and Activities - Challenge Time! (صفحة 23)</title>
+    <!-- تحميل مكتبة Tailwind CSS للتصميم العصري المتجاوب -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- تحميل خطوط عربية وإنجليزية واضحة ومناسبة للأطفال -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #f0f9ff;
+            background-image:
+                radial-gradient(at 8% 10%, rgba(56, 189, 248, 0.30) 0px, transparent 48%),
+                radial-gradient(at 92% 12%, rgba(16, 185, 129, 0.24) 0px, transparent 50%),
+                radial-gradient(at 88% 85%, rgba(251, 191, 36, 0.28) 0px, transparent 48%),
+                radial-gradient(at 12% 88%, rgba(99, 102, 241, 0.22) 0px, transparent 48%),
+                url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Ccircle cx='36' cy='36' r='2' fill='%230284c7' fill-opacity='0.08'/%3E%3Ccircle cx='10' cy='10' r='1.5' fill='%23059669' fill-opacity='0.07'/%3E%3C/g%3E%3C/svg%3E");
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+
+        .en-text {
+            font-family: 'Fredoka', 'Inter', sans-serif;
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+
+        /* حركات لطيفة وحيوية للأطفال */
+        @keyframes pulse-ring {
+            0% { transform: scale(0.85); opacity: 0.9; }
+            50% { transform: scale(1.24); opacity: 0.2; }
+            100% { transform: scale(0.85); opacity: 0.9; }
+        }
+        .speaking-ring {
+            animation: pulse-ring 1.4s infinite ease-in-out;
+        }
+
+        @keyframes float-gentle {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-4px); }
+        }
+        .animate-float {
+            animation: float-gentle 3.8s ease-in-out infinite;
+        }
+
+        @keyframes bubble-rise {
+            0% { transform: translateY(18px) scale(0.85); opacity: 0; }
+            30% { opacity: 0.5; }
+            100% { transform: translateY(-48px) scale(1.1); opacity: 0; }
+        }
+        .bubble-dot {
+            animation: bubble-rise 4.5s infinite ease-in;
+        }
+
+        @keyframes pop-celebrate {
+            0% { transform: scale(0.92); }
+            45% { transform: scale(1.04); }
+            100% { transform: scale(1); }
+        }
+        .pop-success {
+            animation: pop-celebrate 0.42s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            20% { transform: translateX(-7px); }
+            40% { transform: translateX(7px); }
+            60% { transform: translateX(-5px); }
+            80% { transform: translateX(5px); }
+        }
+        .shake {
+            animation: shake 0.45s ease-in-out;
+        }
+
+        /* أزرار لمسية ثلاثية الأبعاد مناسبة للأطفال والشاشات الذكية */
+        .tactile-btn {
+            transition: transform 0.16s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.16s ease, filter 0.16s ease;
+            cursor: pointer;
+        }
+        .tactile-btn:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.03);
+        }
+        .tactile-btn:active {
+            transform: translateY(2px) scale(0.97);
+        }
+
+        .clickable-phrase {
+            cursor: pointer;
+            transition: transform 0.22s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+        }
+        .clickable-phrase:hover {
+            transform: translateY(-2px);
+        }
+
+        /* تظليل البطاقة أو السطر النشط أثناء قراءة المعلمة */
+        .active-reading-box {
+            background-color: #fefce8 !important;
+            border-color: #f59e0b !important;
+            box-shadow: 0 0 0 5px rgba(245, 158, 11, 0.35), 0 18px 28px -6px rgba(245, 158, 11, 0.28) !important;
+            transform: scale(1.015) translateY(-2px) !important;
+            transition: all 0.25s ease;
+            position: relative;
+            z-index: 20;
+        }
+        .active-reading-text {
+            background: linear-gradient(120deg, #fde047 0%, #fef08a 100%);
+            padding: 2px 10px;
+            border-radius: 10px;
+            color: #78350f !important;
+            box-decoration-break: clone;
+            -webkit-box-decoration-break: clone;
+            transition: all 0.25s ease;
+        }
+
+        /* بطاقة زجاجية فاخرة */
+        .storybook-card {
+            background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+            box-shadow: 0 12px 30px -10px rgba(15, 23, 42, 0.08), 0 4px 10px -4px rgba(37, 99, 235, 0.09);
+        }
+
+        /* إخفاء شريط التمرير مع إبقاء الشريط العلوي في سطر واحد */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* قصاصات الاحتفال */
+        .confetti-piece {
+            position: fixed;
+            top: -12px;
+            width: 10px;
+            height: 16px;
+            border-radius: 3px;
+            z-index: 120;
+            pointer-events: none;
+            animation: confetti-fall 2.6s linear forwards;
+        }
+        @keyframes confetti-fall {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            85% { opacity: 1; }
+            100% { transform: translateY(105vh) rotate(560deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body class="min-h-screen text-slate-800 pb-24">
+
+    <!-- ========================================== -->
+    <!-- الشريط العلوي الثابت: العنوان + نجوم الإنجاز + المعلمة الصوتية (في سطر واحد) -->
+    <!-- ========================================== -->
+    <header class="sticky top-0 z-50 bg-white/88 backdrop-blur-xl shadow-md border-b border-blue-100/90">
+        <div class="max-w-7xl mx-auto px-2.5 sm:px-4 py-2 flex flex-nowrap items-center justify-between gap-2 overflow-x-auto no-scrollbar">
+            <!-- عنوان الدرس وعداد النجوم -->
+            <div class="flex flex-nowrap items-center gap-1.5 sm:gap-2 shrink-0">
+                <button type="button" onclick="speakText('Unit 3. Challenge Time! The Traditional Sport of Falconry.')" class="tactile-btn bg-gradient-to-r from-blue-700 via-sky-600 to-emerald-600 text-white px-3 sm:px-4 py-1.5 rounded-full font-bold text-xs sm:text-sm md:text-base shadow-[0_3px_0_#1e3a8a] flex items-center gap-1.5 whitespace-nowrap shrink-0" title="اضغط لسماع العنوان">
+                    <span class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-white/20 flex items-center justify-center text-[11px] shrink-0">
+                        <i class="fa-solid fa-feather-pointed text-amber-200"></i>
+                    </span>
+                    <span class="en-text tracking-wide">Unit 3: Challenge Time!</span>
+                    <i class="fa-solid fa-ear-listen text-sky-100 text-xs sm:text-sm"></i>
+                </button>
+
+                <!-- عداد نجوم الإنجاز الحي (7 جمل قراءة + 4 أسئلة صح وخطأ + هدفان GOAL 21 & 22 = 13 نجمة) -->
+                <div id="star-progress-pill" class="flex items-center gap-1.5 bg-gradient-to-r from-amber-50 to-yellow-50 border-2 border-amber-300/90 px-2.5 py-1 rounded-full shadow-sm whitespace-nowrap shrink-0">
+                    <i class="fa-solid fa-star text-amber-400 text-sm sm:text-base drop-shadow-sm"></i>
+                    <span class="text-[11px] sm:text-xs font-extrabold text-amber-900">النجوم:</span>
+                    <span id="stars-score-text" class="en-text text-xs sm:text-sm font-black text-amber-700">0 / 13</span>
+                    <div class="hidden xl:block w-14 h-2 bg-amber-200/80 rounded-full overflow-hidden">
+                        <div id="stars-progress-bar" class="h-full bg-gradient-to-r from-amber-400 to-orange-500 rounded-full transition-all duration-500" style="width: 0%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- مؤشر المعلمة الصوتية (نفس نظام الصوت التعليمي الهادئ 100%) -->
+            <div id="teacher-status-box" class="flex flex-nowrap items-center gap-1.5 bg-gradient-to-r from-teal-50 to-cyan-50 border border-teal-200/90 px-2 sm:px-2.5 py-1 rounded-full shadow-inner shrink-0">
+                <div class="relative flex items-center justify-center w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-gradient-to-br from-teal-500 to-cyan-600 text-white shrink-0 shadow-sm">
+                    <span id="teacher-pulse" class="hidden absolute inset-0 rounded-full bg-teal-400 speaking-ring"></span>
+                    <i class="fa-solid fa-chalkboard-user relative z-10 text-xs sm:text-sm"></i>
+                </div>
+                <div class="flex flex-nowrap items-center gap-1.5 text-[11px] text-teal-800 font-bold">
+                    <span class="hidden lg:inline whitespace-nowrap">الصوت:</span>
+                    <select id="teacher-voice-select" onchange="changeTeacherVoice(this.value)" class="bg-white border border-teal-300 rounded-xl px-1.5 sm:px-2 py-0.5 text-[10px] sm:text-[11px] font-bold text-teal-950 focus:outline-none focus:ring-2 focus:ring-teal-400 cursor-pointer max-w-[135px] sm:max-w-[185px] md:max-w-none truncate">
+                        <option value="calm-female" selected>معلمة هادئة (صوت تعليمي 0.76x)</option>
+                        <option value="calm-male">معلم هادئ (صوت تعليمي 0.76x)</option>
+                    </select>
+                    <button type="button" onclick="toggleSpeechSpeed()" id="speed-toggle-btn" class="bg-white hover:bg-teal-100 border border-teal-300 rounded-xl px-2 py-0.5 text-[10px] sm:text-[11px] font-bold text-teal-950 transition cursor-pointer flex items-center gap-1 whitespace-nowrap shrink-0" title="تبديل سرعة النطق للتدريب">
+                        <i class="fa-solid fa-gauge-high text-teal-600"></i>
+                        <span id="speed-label">هادئ (0.76x)</span>
+                    </button>
+                </div>
+                <button type="button" onclick="stopAudio()" id="stop-audio-btn" class="hidden bg-rose-500 hover:bg-rose-600 text-white px-2.5 py-1 rounded-full text-[11px] font-bold transition shadow-sm cursor-pointer whitespace-nowrap shrink-0">
+                    <i class="fa-solid fa-stop"></i> إيقاف
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- مؤشر القراءة الحي -->
+    <div id="liveReadingToast" class="fixed bottom-16 left-1/2 -translate-x-1/2 z-50 bg-slate-900/95 backdrop-blur-md text-white px-5 py-2.5 rounded-2xl shadow-2xl border border-sky-400/40 flex items-center gap-3 transition-all duration-300 opacity-0 pointer-events-none translate-y-8 max-w-[94vw]">
+        <div class="w-3 h-3 rounded-full bg-emerald-400 animate-ping flex-shrink-0"></div>
+        <div class="truncate" dir="ltr">
+            <span id="toastRateLabel" class="text-[11px] text-teal-300 block font-sans">Calm Educational Voice (0.76x):</span>
+            <span id="toastWord" class="en-text font-black text-amber-300 text-base sm:text-lg tracking-wide">...</span>
+        </div>
+    </div>
+
+    <!-- صندوق الإشعارات اللطيف للأطفال -->
+    <div id="toast-message" class="fixed bottom-5 left-1/2 transform -translate-x-1/2 z-50 hidden bg-gradient-to-r from-slate-900 to-blue-950 text-white px-6 py-3 rounded-2xl shadow-2xl border border-amber-400/40 font-bold text-sm flex items-center gap-2.5 transition-all max-w-[92vw]">
+        <i class="fa-solid fa-sparkles text-amber-400 text-base"></i>
+        <span id="toast-text">أحسنت!</span>
+    </div>
+
+    <!-- المحتوى الرئيسي للدرس -->
+    <main class="max-w-7xl mx-auto px-3.5 sm:px-5 pt-6 space-y-9">
+
+        <!-- ========================================== -->
+        <!-- بطاقة الترحيب البصرية (Hero Banner) لصفحة 23 -->
+        <!-- ========================================== -->
+        <section class="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-blue-700 via-sky-600 to-emerald-600 text-white shadow-xl border-2 border-white/60 p-5 sm:p-7">
+            <!-- فقاعات لطيفة في الخلفية -->
+            <span class="bubble-dot absolute bottom-2 left-12 w-4 h-4 rounded-full bg-white/25"></span>
+            <span class="bubble-dot absolute bottom-4 left-36 w-2.5 h-2.5 rounded-full bg-white/30" style="animation-delay: 1.2s;"></span>
+            <span class="bubble-dot absolute bottom-1 right-24 w-5 h-5 rounded-full bg-white/20" style="animation-delay: 2.1s;"></span>
+            <span class="bubble-dot absolute bottom-5 right-52 w-3 h-3 rounded-full bg-amber-200/35" style="animation-delay: 0.6s;"></span>
+
+            <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-5">
+                <div class="space-y-2.5 text-center lg:text-right">
+                    <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md border border-white/30 px-3.5 py-1 rounded-full text-xs sm:text-sm font-extrabold">
+                        <i class="fa-solid fa-crown text-amber-300"></i>
+                        <span>الوحدة الثالثة • الرياضة التراثية السعودية • الصفحة 23</span>
+                    </div>
+                    <h1 class="text-3xl sm:text-5xl font-black leading-tight drop-shadow-sm flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
+                        <span class="en-text tracking-wide cursor-pointer" onclick="speakText('Challenge Time!')">Challenge Time!</span>
+                        <span class="en-text inline-block bg-amber-300 text-blue-950 px-3.5 py-0.5 rounded-2xl text-xl sm:text-2xl shadow-md cursor-pointer" onclick="speakText('The Traditional Sport of Falconry')">Falconry</span>
+                    </h1>
+                </div>
+
+                <!-- بطاقتان سريعتان متوسّطتان لتشغيل نص الصقارة أو الانتقال لاختبار صح وخطأ -->
+                <div dir="ltr" class="flex flex-wrap items-center justify-center gap-3 shrink-0">
+                    <button type="button" onclick="playFullFalconryPassage()" class="tactile-btn bg-white/95 hover:bg-white text-blue-700 rounded-2xl px-5 py-3.5 shadow-[0_4px_0_rgba(15,23,42,0.18)] grid grid-cols-1 place-items-center text-center gap-2 min-w-[205px]">
+                        <span class="en-text inline-flex items-center justify-center gap-1.5 text-base font-black leading-none">
+                            <i class="fa-solid fa-book-open-reader text-blue-600"></i>
+                            <span>Listen &amp; Read</span>
+                        </span>
+                        <span dir="rtl" class="block w-full text-center text-xs sm:text-sm font-bold text-slate-500 leading-none">استمع لقصة الصقارة (7)</span>
+                    </button>
+                    <button type="button" onclick="scrollToTrueFalse()" class="tactile-btn bg-amber-300 hover:bg-amber-200 text-blue-950 rounded-2xl px-5 py-3.5 shadow-[0_4px_0_#b45309] grid grid-cols-1 place-items-center text-center gap-2 min-w-[205px]">
+                        <span class="en-text inline-flex items-center justify-center gap-1.5 text-base font-black leading-none">
+                            <i class="fa-solid fa-circle-check text-emerald-700"></i>
+                            <span>True or False?</span>
+                        </span>
+                        <span dir="rtl" class="block w-full text-center text-xs sm:text-sm font-bold text-amber-950 leading-none">اختبار صح أم خطأ (4)</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- القسم الأول (تمرين 3): The Traditional Sport of Falconry - Listen and read. (CD1 33) -->
+        <!-- ========================================== -->
+        <section class="storybook-card rounded-[2rem] border-2 border-blue-200/90 overflow-hidden">
+            <!-- رأس التمرين الثالث -->
+            <div dir="ltr" class="bg-gradient-to-r from-blue-700 via-sky-600 to-teal-600 p-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-white">
+                <div class="flex items-center gap-3 clickable-phrase" onclick="speakText('3. The Traditional Sport of Falconry. Listen and read.')">
+                    <span class="bg-white text-blue-700 w-10 h-10 rounded-2xl flex items-center justify-center font-black text-xl shadow-md shrink-0 en-text">3</span>
+                    <div>
+                        <h2 class="en-text text-lg sm:text-2xl font-extrabold tracking-wide leading-snug">The Traditional Sport of Falconry</h2>
+                        <p class="en-text text-xs sm:text-sm text-sky-100 font-semibold mt-0.5">Listen and read.</p>
+                        <span class="text-xs text-sky-100 font-bold flex items-center gap-1.5 mt-1">
+                            <span class="bg-white/20 px-2 py-0.5 rounded-md en-text">CD1 33</span>
+                            <span dir="rtl">• الرياضة التقليدية لصيد الصقور (الصقارة) • اضغط على أي جملة للاستماع إليها</span>
+                        </span>
+                    </div>
+                </div>
+                <div dir="rtl" class="flex flex-wrap items-center gap-2 ml-auto">
+                    <button type="button" onclick="playFullFalconryPassage()" class="tactile-btn bg-amber-300 hover:bg-amber-200 text-blue-950 px-4 py-2 rounded-full text-xs sm:text-sm font-black flex items-center gap-2 shadow-[0_3px_0_#1e3a8a]">
+                        <i class="fa-solid fa-volume-high"></i>
+                        <span>تشغيل النص كاملاً</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- جسم التمرين الثالث: النص التفاعلي (يسار) + الصورة التراثية السعودية للصقار والصقر (يمين) -->
+            <div dir="ltr" class="p-4 sm:p-6 bg-gradient-to-b from-sky-50/45 to-white space-y-6">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+                    <!-- العمود الأيسر: جمل النص السبعة مقسمة بوضوح لفقرتين مع الترجمة العربية المتوسّطة -->
+                    <div class="lg:col-span-7 space-y-4">
+
+                        <!-- الفقرة الأولى -->
+                        <div class="bg-white/95 rounded-3xl border-2 border-blue-200/80 p-4 shadow-sm space-y-3">
+                            <div class="flex items-center justify-between border-b border-blue-100 pb-2">
+                                <span dir="rtl" class="inline-flex items-center gap-1.5 text-xs font-black text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full">
+                                    <i class="fa-solid fa-flag text-emerald-600"></i>
+                                    <span>الفقرة الأولى • الصقارة في المملكة العربية السعودية</span>
+                                </span>
+                                <button type="button" onclick="playParagraph(1)" class="tactile-btn bg-blue-50 hover:bg-blue-600 text-blue-700 hover:text-white px-3 py-1 rounded-full text-xs font-extrabold transition flex items-center gap-1.5">
+                                    <i class="fa-solid fa-play text-[10px]"></i>
+                                    <span dir="rtl">استمع للفقرة 1</span>
+                                </button>
+                            </div>
+
+                            <!-- Sentence 1 -->
+                            <div id="read-s-1" onclick="speakReadingSentence(1)" class="sentence-box clickable-phrase bg-sky-50/55 hover:bg-sky-50 border-2 border-sky-100 hover:border-amber-400 rounded-2xl p-3.5 space-y-1.5 group">
+                                <div class="grid grid-cols-[2rem_1fr_2rem] items-center gap-2">
+                                    <span class="w-8 shrink-0" aria-hidden="true"></span>
+                                    <p class="sentence-text en-text text-lg sm:text-xl font-extrabold text-slate-900 leading-relaxed text-center">
+                                        <span class="text-blue-700">Falconry</span> is a popular sport in the <span class="text-emerald-700">Kingdom of Saudi Arabia</span>.
+                                    </p>
+                                    <span class="w-8 h-8 rounded-full bg-white border border-sky-200 group-hover:bg-blue-600 text-blue-600 group-hover:text-white flex items-center justify-center shrink-0 transition-colors text-xs">
+                                        <i class="fa-solid fa-volume-high"></i>
+                                    </span>
+                                </div>
+                                <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-600 border-t border-sky-100 pt-1.5 text-center">الصقارة رياضة شعبية مشهورة في المملكة العربية السعودية.</p>
+                            </div>
+
+                            <!-- Sentence 2 -->
+                            <div id="read-s-2" onclick="speakReadingSentence(2)" class="sentence-box clickable-phrase bg-sky-50/55 hover:bg-sky-50 border-2 border-sky-100 hover:border-amber-400 rounded-2xl p-3.5 space-y-1.5 group">
+                                <div class="grid grid-cols-[2rem_1fr_2rem] items-center gap-2">
+                                    <span class="w-8 shrink-0" aria-hidden="true"></span>
+                                    <p class="sentence-text en-text text-lg sm:text-xl font-extrabold text-slate-900 leading-relaxed text-center">
+                                        Many people have <span class="text-amber-700">falcons</span> that are trained to <span class="text-rose-600">hunt</span> other birds and animals.
+                                    </p>
+                                    <span class="w-8 h-8 rounded-full bg-white border border-sky-200 group-hover:bg-blue-600 text-blue-600 group-hover:text-white flex items-center justify-center shrink-0 transition-colors text-xs">
+                                        <i class="fa-solid fa-volume-high"></i>
+                                    </span>
+                                </div>
+                                <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-600 border-t border-sky-100 pt-1.5 text-center">يمتلك كثير من الناس صقوراً مدرّبة على صيد الطيور والحيوانات الأخرى.</p>
+                            </div>
+                        </div>
+
+                        <!-- الفقرة الثانية -->
+                        <div class="bg-white/95 rounded-3xl border-2 border-amber-200/90 p-4 shadow-sm space-y-3">
+                            <div class="flex items-center justify-between border-b border-amber-100 pb-2">
+                                <span dir="rtl" class="inline-flex items-center gap-1.5 text-xs font-black text-amber-800 bg-amber-50 border border-amber-200 px-3 py-1 rounded-full">
+                                    <i class="fa-solid fa-bolt text-amber-600"></i>
+                                    <span>الفقرة الثانية • قدرات الصقر المذهلة</span>
+                                </span>
+                                <button type="button" onclick="playParagraph(2)" class="tactile-btn bg-amber-50 hover:bg-amber-500 text-amber-800 hover:text-white px-3 py-1 rounded-full text-xs font-extrabold transition flex items-center gap-1.5">
+                                    <i class="fa-solid fa-play text-[10px]"></i>
+                                    <span dir="rtl">استمع للفقرة 2</span>
+                                </button>
+                            </div>
+
+                            <!-- Sentence 3 -->
+                            <div id="read-s-3" onclick="speakReadingSentence(3)" class="sentence-box clickable-phrase bg-amber-50/45 hover:bg-amber-50 border-2 border-amber-100 hover:border-amber-400 rounded-2xl p-3.5 space-y-1.5 group">
+                                <div class="grid grid-cols-[2rem_1fr_2rem] items-center gap-2">
+                                    <span class="w-8 shrink-0" aria-hidden="true"></span>
+                                    <p class="sentence-text en-text text-lg sm:text-xl font-extrabold text-slate-900 leading-relaxed text-center">
+                                        Falcons are very <span class="text-amber-700">strong</span> birds.
+                                    </p>
+                                    <span class="w-8 h-8 rounded-full bg-white border border-amber-200 group-hover:bg-amber-500 text-amber-600 group-hover:text-white flex items-center justify-center shrink-0 transition-colors text-xs">
+                                        <i class="fa-solid fa-volume-high"></i>
+                                    </span>
+                                </div>
+                                <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-600 border-t border-amber-100 pt-1.5 text-center">الصقور طيور قوية جداً.</p>
+                            </div>
+
+                            <!-- Sentence 4 -->
+                            <div id="read-s-4" onclick="speakReadingSentence(4)" class="sentence-box clickable-phrase bg-amber-50/45 hover:bg-amber-50 border-2 border-amber-100 hover:border-amber-400 rounded-2xl p-3.5 space-y-1.5 group">
+                                <div class="grid grid-cols-[2rem_1fr_2rem] items-center gap-2">
+                                    <span class="w-8 shrink-0" aria-hidden="true"></span>
+                                    <p class="sentence-text en-text text-lg sm:text-xl font-extrabold text-slate-900 leading-relaxed text-center">
+                                        They can fly <span class="text-sky-700">fast</span> and <span class="text-rose-600">dive even faster</span>.
+                                    </p>
+                                    <span class="w-8 h-8 rounded-full bg-white border border-amber-200 group-hover:bg-amber-500 text-amber-600 group-hover:text-white flex items-center justify-center shrink-0 transition-colors text-xs">
+                                        <i class="fa-solid fa-volume-high"></i>
+                                    </span>
+                                </div>
+                                <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-600 border-t border-amber-100 pt-1.5 text-center">تستطيع الطيران بسرعة والانقضاض بسرعة أكبر بكثير.</p>
+                            </div>
+
+                            <!-- Sentence 5 -->
+                            <div id="read-s-5" onclick="speakReadingSentence(5)" class="sentence-box clickable-phrase bg-amber-50/45 hover:bg-amber-50 border-2 border-amber-100 hover:border-amber-400 rounded-2xl p-3.5 space-y-1.5 group">
+                                <div class="grid grid-cols-[2rem_1fr_2rem] items-center gap-2">
+                                    <span class="w-8 shrink-0" aria-hidden="true"></span>
+                                    <p class="sentence-text en-text text-lg sm:text-xl font-extrabold text-slate-900 leading-relaxed text-center">
+                                        They <span class="text-indigo-700">see very far</span>, so they can <span class="text-teal-700">spot</span> animals that are kilometers away.
+                                    </p>
+                                    <span class="w-8 h-8 rounded-full bg-white border border-amber-200 group-hover:bg-amber-500 text-amber-600 group-hover:text-white flex items-center justify-center shrink-0 transition-colors text-xs">
+                                        <i class="fa-solid fa-volume-high"></i>
+                                    </span>
+                                </div>
+                                <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-600 border-t border-amber-100 pt-1.5 text-center">إنها ترى لمسافات بعيدة جداً، لذا يمكنها رصد الحيوانات على بُعد كيلومترات.</p>
+                            </div>
+
+                            <!-- Sentence 6 -->
+                            <div id="read-s-6" onclick="speakReadingSentence(6)" class="sentence-box clickable-phrase bg-amber-50/45 hover:bg-amber-50 border-2 border-amber-100 hover:border-amber-400 rounded-2xl p-3.5 space-y-1.5 group">
+                                <div class="grid grid-cols-[2rem_1fr_2rem] items-center gap-2">
+                                    <span class="w-8 shrink-0" aria-hidden="true"></span>
+                                    <p class="sentence-text en-text text-lg sm:text-xl font-extrabold text-slate-900 leading-relaxed text-center">
+                                        They have very <span class="text-rose-600">sharp talons</span> that they use to attack and catch their <span class="text-amber-700">prey</span>.
+                                    </p>
+                                    <span class="w-8 h-8 rounded-full bg-white border border-amber-200 group-hover:bg-amber-500 text-amber-600 group-hover:text-white flex items-center justify-center shrink-0 transition-colors text-xs">
+                                        <i class="fa-solid fa-volume-high"></i>
+                                    </span>
+                                </div>
+                                <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-600 border-t border-amber-100 pt-1.5 text-center">لديها مخالب حادة جداً تستخدمها لمهاجمة فريستها والإمساك بها.</p>
+                            </div>
+
+                            <!-- Sentence 7 -->
+                            <div id="read-s-7" onclick="speakReadingSentence(7)" class="sentence-box clickable-phrase bg-emerald-50/55 hover:bg-emerald-50 border-2 border-emerald-200 hover:border-amber-400 rounded-2xl p-3.5 space-y-1.5 group">
+                                <div class="grid grid-cols-[2rem_1fr_2rem] items-center gap-2">
+                                    <span class="w-8 shrink-0" aria-hidden="true"></span>
+                                    <p class="sentence-text en-text text-lg sm:text-xl font-extrabold text-emerald-900 leading-relaxed text-center">
+                                        They are <span class="text-emerald-600">amazing</span> to watch!
+                                    </p>
+                                    <span class="w-8 h-8 rounded-full bg-white border border-emerald-200 group-hover:bg-emerald-600 text-emerald-600 group-hover:text-white flex items-center justify-center shrink-0 transition-colors text-xs">
+                                        <i class="fa-solid fa-volume-high"></i>
+                                    </span>
+                                </div>
+                                <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-600 border-t border-emerald-100 pt-1.5 text-center">إنها مذهلة حقاً عند المشاهدة!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- العمود الأيمن: الرسمة التراثية السعودية للصقار والصقر في الصحراء + بطاقة المفردات -->
+                    <div class="lg:col-span-5 space-y-4 lg:sticky lg:top-20">
+                        <div id="falconry-scene-card" onclick="speakText('The Traditional Sport of Falconry in the Kingdom of Saudi Arabia.', null, false, 'falconry-scene-card')" class="sentence-box clickable-phrase bg-white rounded-[1.9rem] border-2 border-amber-300 hover:border-amber-400 p-3.5 shadow-lg space-y-3 group">
+                            <div class="w-full aspect-square rounded-2xl overflow-hidden border-2 border-amber-100 bg-[#fbd1a8] shadow-inner">
+                                <!-- SVG: Editorial Vector Illustration of Saudi Falconer & Falcon in Golden Desert Matching Reference Image -->
+                                <svg viewBox="0 0 380 380" preserveAspectRatio="xMidYMid slice" class="w-full h-full group-hover:scale-[1.03] transition-transform duration-500">
+                                    <defs>
+                                        <!-- تدرج السماء الصحراوية الدافئة -->
+                                        <linearGradient id="desSky" x1="0%" y1="0%" x2="0%" y2="100%">
+                                            <stop offset="0%" stop-color="#f9cca0"/>
+                                            <stop offset="55%" stop-color="#fbd6b0"/>
+                                            <stop offset="100%" stop-color="#fce1c4"/>
+                                        </linearGradient>
+                                        <!-- تدرجات الكثبان الرملية الذهبية -->
+                                        <linearGradient id="duneFar" x1="0%" y1="0%" x2="0%" y2="100%">
+                                            <stop offset="0%" stop-color="#f4ab64"/>
+                                            <stop offset="100%" stop-color="#e79348"/>
+                                        </linearGradient>
+                                        <linearGradient id="duneMid" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#ec9649"/>
+                                            <stop offset="100%" stop-color="#d87b33"/>
+                                        </linearGradient>
+                                        <linearGradient id="duneFront" x1="0%" y1="0%" x2="0%" y2="100%">
+                                            <stop offset="0%" stop-color="#f3a054"/>
+                                            <stop offset="100%" stop-color="#de8238"/>
+                                        </linearGradient>
+                                        <!-- تدرجات النخيل الصحراوي -->
+                                        <linearGradient id="palmWarm" x1="0%" y1="0%" x2="0%" y2="100%">
+                                            <stop offset="0%" stop-color="#d27b3d"/>
+                                            <stop offset="100%" stop-color="#b45d26"/>
+                                        </linearGradient>
+                                        <!-- تدرجات الثوب والغترة البيضاء بتظليل سماوي ناعم -->
+                                        <linearGradient id="thobeWhite" x1="15%" y1="0%" x2="85%" y2="100%">
+                                            <stop offset="0%" stop-color="#ffffff"/>
+                                            <stop offset="72%" stop-color="#f5f9fd"/>
+                                            <stop offset="100%" stop-color="#dfecf7"/>
+                                        </linearGradient>
+                                        <linearGradient id="thobeFoldBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#d2e4f4"/>
+                                            <stop offset="100%" stop-color="#b6d1e8"/>
+                                        </linearGradient>
+                                        <!-- تدرج البشرة الدافئة -->
+                                        <linearGradient id="falconerSkin" x1="20%" y1="0%" x2="80%" y2="100%">
+                                            <stop offset="0%" stop-color="#efb292"/>
+                                            <stop offset="65%" stop-color="#e29977"/>
+                                            <stop offset="100%" stop-color="#cc7e5c"/>
+                                        </linearGradient>
+                                        <!-- تدرج قفاز الصقارة الداكن -->
+                                        <linearGradient id="darkGloveGrad" x1="10%" y1="0%" x2="90%" y2="100%">
+                                            <stop offset="0%" stop-color="#303d54"/>
+                                            <stop offset="55%" stop-color="#1e2738"/>
+                                            <stop offset="100%" stop-color="#111722"/>
+                                        </linearGradient>
+                                        <!-- تدرج جناح الصقر وذيله -->
+                                        <linearGradient id="peregrineWing" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#33435c"/>
+                                            <stop offset="55%" stop-color="#202b3d"/>
+                                            <stop offset="100%" stop-color="#121926"/>
+                                        </linearGradient>
+                                        <linearGradient id="peregrineTail" x1="0%" y1="0%" x2="0%" y2="100%">
+                                            <stop offset="0%" stop-color="#c4d9ea"/>
+                                            <stop offset="100%" stop-color="#90adc7"/>
+                                        </linearGradient>
+                                    </defs>
+
+                                    <!-- ========================================== -->
+                                    <!-- 1. السماء الصحراوية الدافئة وأشجار النخيل -->
+                                    <!-- ========================================== -->
+                                    <rect width="380" height="380" fill="url(#desSky)"/>
+
+                                    <!-- النخلة الصغيرة المائلة على اليسار -->
+                                    <g fill="url(#palmWarm)">
+                                        <path d="M74,218 C66,204 58,194 49,184 L53,182 C62,192 70,202 79,216 Z"/>
+                                        <g transform="translate(50, 184)">
+                                            <path d="M0,0 C-10,-8 -18,-8 -24,-2 C-16,-3 -9,-1 0,0 Z"/>
+                                            <path d="M0,0 C-12,-2 -18,4 -21,12 C-15,6 -8,3 0,0 Z"/>
+                                            <path d="M0,0 C-6,-12 -10,-18 -6,-24 C-3,-16 -2,-9 0,0 Z"/>
+                                            <path d="M0,0 C4,-12 10,-16 17,-16 C10,-11 5,-6 0,0 Z"/>
+                                            <path d="M0,0 C12,-6 20,-4 24,4 C16,1 9,0 0,0 Z"/>
+                                            <path d="M0,0 C8,4 14,10 14,18 C9,11 4,6 0,0 Z"/>
+                                        </g>
+                                    </g>
+
+                                    <!-- واحة النخيل الخلفية في الوسط (نخلة طويلة + 3 نخلات محيطة) -->
+                                    <g fill="url(#palmWarm)">
+                                        <!-- النخلة الوسطى اليسرى -->
+                                        <path d="M202,232 C198,214 195,196 194,178 L199,178 C200,196 204,214 209,232 Z"/>
+                                        <g transform="translate(196, 178)">
+                                            <path d="M0,0 C-14,-10 -24,-8 -31,1 C-21,-2 -12,0 0,0 Z"/>
+                                            <path d="M0,0 C-15,0 -23,8 -26,18 C-18,10 -10,5 0,0 Z"/>
+                                            <path d="M0,0 C-10,-16 -14,-24 -8,-30 C-5,-20 -3,-11 0,0 Z"/>
+                                            <path d="M0,0 C4,-16 12,-22 22,-22 C13,-15 7,-8 0,0 Z"/>
+                                            <path d="M0,0 C15,-8 25,-5 30,5 C20,1 11,0 0,0 Z"/>
+                                            <path d="M0,0 C11,4 18,12 18,22 C12,14 6,7 0,0 Z"/>
+                                        </g>
+
+                                        <!-- النخلة الصغيرة السفلية في الواحة -->
+                                        <path d="M204,234 C202,222 201,212 201,203 L205,203 C205,212 206,222 209,234 Z"/>
+                                        <g transform="translate(203, 203)">
+                                            <path d="M0,0 C-10,-6 -16,-4 -20,2 C-13,0 -7,0 0,0 Z"/>
+                                            <path d="M0,0 C-7,-11 -8,-17 -3,-20 C-2,-13 -1,-7 0,0 Z"/>
+                                            <path d="M0,0 C6,-10 13,-12 18,-8 C11,-6 6,-3 0,0 Z"/>
+                                            <path d="M0,0 C10,-2 16,3 18,10 C11,5 6,2 0,0 Z"/>
+                                        </g>
+
+                                        <!-- النخلة الطويلة الرئيسية في الوسط -->
+                                        <path d="M210,236 C214,206 220,178 224,148 L231,148 C226,178 220,206 218,236 Z"/>
+                                        <g transform="translate(227, 148)">
+                                            <path d="M0,0 C-18,-16 -30,-14 -39,-4 C-26,-6 -14,-2 0,0 Z"/>
+                                            <path d="M0,0 C-22,-4 -33,6 -37,20 C-26,10 -14,5 0,0 Z"/>
+                                            <path d="M0,0 C-14,10 -20,22 -18,34 C-12,21 -7,11 0,0 Z"/>
+                                            <path d="M0,0 C-12,-20 -16,-32 -8,-38 C-4,-26 -2,-14 0,0 Z"/>
+                                            <path d="M0,0 C4,-22 14,-30 26,-30 C16,-20 9,-10 0,0 Z"/>
+                                            <path d="M0,0 C18,-14 31,-11 38,0 C26,-4 14,-2 0,0 Z"/>
+                                            <path d="M0,0 C20,0 31,10 34,24 C24,13 13,6 0,0 Z"/>
+                                            <path d="M0,0 C12,10 18,22 16,33 C11,21 6,11 0,0 Z"/>
+                                        </g>
+
+                                        <!-- النخلة المتوسطة اليمنى -->
+                                        <path d="M218,236 C228,220 238,208 247,196 L252,199 C243,210 234,222 225,237 Z"/>
+                                        <g transform="translate(249, 197)">
+                                            <path d="M0,0 C-14,-10 -22,-8 -28,0 C-19,-2 -10,-1 0,0 Z"/>
+                                            <path d="M0,0 C-14,2 -21,10 -22,20 C-15,12 -8,6 0,0 Z"/>
+                                            <path d="M0,0 C-6,-15 -8,-24 -2,-28 C-1,-18 0,-10 0,0 Z"/>
+                                            <path d="M0,0 C8,-14 17,-16 25,-12 C16,-9 9,-4 0,0 Z"/>
+                                            <path d="M0,0 C14,-2 22,4 24,14 C16,7 9,3 0,0 Z"/>
+                                        </g>
+                                    </g>
+
+                                    <!-- ========================================== -->
+                                    <!-- 2. الكثبان الرملية الذهبية المتدرجة -->
+                                    <!-- ========================================== -->
+                                    <!-- الكثيب البعيد (خلفية) -->
+                                    <path d="M0,224 C44,212 96,204 148,214 C188,222 232,232 276,220 C310,210 338,198 358,196 C366,196 374,202 380,206 L380,380 L0,380 Z" fill="url(#duneFar)"/>
+                                    <!-- ظل حافة الكثيب الأيمن المميزة -->
+                                    <path d="M358,196 C352,214 342,232 330,250 L380,258 L380,206 C374,202 366,196 358,196 Z" fill="#d87832"/>
+                                    <!-- تموج رملي وسطي -->
+                                    <path d="M0,248 C54,238 116,246 184,264 C248,280 318,266 380,248 L380,380 L0,380 Z" fill="url(#duneMid)"/>
+                                    <!-- الكثيب الأمامي المضيء وخطوط الرياح الناعمة -->
+                                    <path d="M0,282 C72,276 154,296 244,306 C302,312 346,304 380,294 L380,380 L0,380 Z" fill="url(#duneFront)"/>
+                                    <path d="M168,318 C236,330 312,332 380,322 L380,334 C312,344 238,342 168,328 Z" fill="#cb6e2a" opacity="0.55"/>
+                                    <path d="M0,338 C46,348 92,352 138,348 L138,360 C92,364 46,358 0,348 Z" fill="#cb6e2a" opacity="0.45"/>
+
+                                    <!-- ========================================== -->
+                                    <!-- 3. الصقّار السعودي بالثوب الأبيض والغترة والعقال الأسود -->
+                                    <!-- ========================================== -->
+                                    <g>
+                                        <!-- الرقبة الدافئة للصقار -->
+                                        <path d="M122,190 L152,202 L148,236 C134,240 120,236 110,224 Z" fill="url(#falconerSkin)"/>
+                                        <path d="M124,196 C134,208 142,216 150,218 L152,202 L124,190 Z" fill="#b96d4e" opacity="0.45"/>
+
+                                        <!-- الذراع اليمنى الممدودة للأمام بالثوب الأبيض نحو الصقر -->
+                                        <path d="M166,242 C188,248 206,278 214,300 C226,294 240,282 252,270 L272,292 C258,314 236,336 218,338 C200,340 190,322 184,306 L176,380 L58,380 C56,336 58,284 72,248 C84,226 100,220 116,226 C130,234 146,238 158,238 C162,238 164,240 166,242 Z" fill="url(#thobeWhite)"/>
+
+                                        <!-- تظليل سماوي ناعم لطيات الثوب والأكمام -->
+                                        <path d="M188,282 C196,298 204,316 218,318 C234,320 250,302 264,284 L272,292 C258,314 236,336 218,338 C202,339 192,324 186,308 Z" fill="url(#thobeFoldBlue)"/>
+                                        <path d="M62,286 C72,312 80,348 84,380 L58,380 C56,348 58,312 62,286 Z" fill="url(#thobeFoldBlue)" opacity="0.7"/>
+                                        <path d="M150,256 L158,298 L168,350 L160,352 L152,300 L146,258 Z" fill="url(#thobeFoldBlue)" opacity="0.75"/>
+                                        <!-- ياقة الثوب وفتحة الأزرار الصغيرة -->
+                                        <path d="M114,226 C128,240 144,246 156,240" fill="none" stroke="#b6d1e8" stroke-width="2.4" stroke-linecap="round"/>
+                                        <path d="M148,246 L160,312" fill="none" stroke="#c3daf0" stroke-width="2" stroke-linecap="round"/>
+                                        <circle cx="155" cy="272" r="2" fill="#9fbcd6"/>
+                                        <circle cx="158" cy="292" r="2" fill="#9fbcd6"/>
+
+                                        <!-- خيط السبوق والشرابة السوداء المتدلية من قفاز الصقار -->
+                                        <g>
+                                            <path d="M266,272 C264,292 263,308 263,322" fill="none" stroke="#182030" stroke-width="2.6" stroke-linecap="round"/>
+                                            <path d="M265,274 C274,288 286,284 284,270 C282,258 270,258 266,270" fill="none" stroke="#2d3b52" stroke-width="2.2"/>
+                                            <!-- الشرابة السفلية الداكنة -->
+                                            <path d="M260,314 L266,314 L269,331 C269,336 257,336 257,331 Z" fill="#1b2436" stroke="#0f172a" stroke-width="1.2"/>
+                                            <rect x="259" y="311" width="8" height="4" rx="2" fill="#334155"/>
+                                        </g>
+
+                                        <!-- قفاز الصقارة الجلدي الداكن (الدس) بقبضة محكمة -->
+                                        <g>
+                                            <path d="M238,274 L262,244 C266,238 276,238 282,240 C290,242 294,248 292,254 C295,258 294,264 290,268 C292,273 288,278 282,278 L272,278 L256,294 C248,290 240,282 238,274 Z" fill="url(#darkGloveGrad)" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round"/>
+                                            <!-- تفاصيل طيات الأصابع والإبهام على القفاز -->
+                                            <path d="M276,246 L290,248 M274,255 L291,257 M274,264 L289,266" fill="none" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+                                            <path d="M264,254 C269,250 276,252 278,258 C278,264 272,268 266,266" fill="#28354a" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+                                            <path d="M244,274 C250,278 256,284 260,288" fill="none" stroke="#475569" stroke-width="1.6" stroke-linecap="round"/>
+                                        </g>
+
+                                        <!-- رأس الصقار (منظر جانبي وسيم ينظر نحو صقره) -->
+                                        <g>
+                                            <!-- الوجه والأنف والشفاه -->
+                                            <path d="M126,154 C144,148 164,150 168,164 C169,170 172,175 174,180 C175,184 171,187 167,188 L168,194 C166,197 168,200 167,204 C166,210 158,214 148,212 C134,208 122,196 120,178 C118,168 120,160 126,154 Z" fill="url(#falconerSkin)"/>
+                                            <!-- الأذن الصغيرة الظاهرة -->
+                                            <path d="M132,180 C126,178 124,188 130,194 C133,196 136,194 137,191" fill="#e29977" stroke="#b96d4e" stroke-width="1.4" stroke-linecap="round"/>
+                                            <!-- الحاجب والعين المركّزة نحو الصقر -->
+                                            <path d="M148,164 C154,160 162,160 166,164" fill="none" stroke="#111827" stroke-width="3.2" stroke-linecap="round"/>
+                                            <path d="M152,172 Q158,168 163,172" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round"/>
+                                            <ellipse cx="158" cy="173" rx="3.4" ry="2.2" fill="#ffffff"/>
+                                            <circle cx="159" cy="173" r="1.8" fill="#111827"/>
+                                            <!-- ظل خفيف أسفل الأنف والخد -->
+                                            <path d="M167,185 C163,186 160,185 159,182" fill="none" stroke="#b96d4e" stroke-width="1.6" stroke-linecap="round"/>
+                                            <!-- اللحية السوداء الأنيقة والشارب المرتب -->
+                                            <path d="M136,172 C139,182 146,192 158,194 C162,194 166,194 168,194 C167,199 167,205 166,209 C162,216 148,217 136,209 C130,204 128,196 128,186 C132,186 134,180 132,174 Z" fill="#111827"/>
+                                            <path d="M156,192 C161,189 167,189 170,192 L169,195 C165,193 161,194 157,196 Z" fill="#111827"/>
+                                            <!-- الفم الهادئ داخل اللحية -->
+                                            <path d="M160,197 Q164,199 167,197" fill="none" stroke="#e29977" stroke-width="2" stroke-linecap="round"/>
+                                            <!-- خصلة شعر داكنة عند مؤخرة الرقبة -->
+                                            <path d="M118,194 L126,192 L120,208 L114,206 Z" fill="#111827"/>
+                                        </g>
+
+                                        <!-- الغترة البيضاء المتدفقة بأناقة فوق الرأس والكتف والصدر -->
+                                        <g>
+                                            <!-- الجزء العلوي والمحيط بالرأس -->
+                                            <path d="M90,174 C90,144 114,128 144,134 C158,138 166,146 168,154 C156,154 146,158 136,172 C128,184 120,198 112,212 L86,214 C86,200 88,186 90,174 Z" fill="url(#thobeWhite)"/>
+                                            <!-- تظليل سماوي ناعم لثنيات الغترة حول الوجه -->
+                                            <path d="M168,154 C154,152 142,158 130,174 C122,186 116,200 110,214 L100,212 C108,194 118,176 128,164 C138,152 152,146 166,148 Z" fill="url(#thobeFoldBlue)"/>
+                                            <path d="M104,162 C98,178 96,196 96,212 L104,212 C106,194 110,176 118,162 Z" fill="url(#thobeFoldBlue)" opacity="0.65"/>
+
+                                            <!-- الطية الجانبية الطويلة المنسدلة للغترة على الصدر والكتف (التشخيصة السعودية) -->
+                                            <path d="M88,208 C108,224 126,246 134,274 C142,304 144,336 138,358 C134,364 126,356 118,334 C108,308 98,284 82,262 C74,250 74,230 82,216 Z" fill="#ffffff"/>
+                                            <path d="M88,208 C110,224 126,248 134,274 C142,304 144,336 138,358 C135,364 128,358 122,340 C112,312 102,286 84,264" fill="none" stroke="#9fc0dc" stroke-width="2.6" stroke-linecap="round"/>
+                                            <path d="M80,222 C98,238 114,262 122,292 C128,314 130,334 128,348" fill="none" stroke="#b6d1e8" stroke-width="2.2" stroke-linecap="round"/>
+                                            <path d="M74,234 C90,252 104,276 112,306" fill="none" stroke="#c8def0" stroke-width="2" stroke-linecap="round"/>
+
+                                            <!-- العقال الأسود المزدوج الأنيق -->
+                                            <path d="M94,154 C112,146 136,140 160,138" fill="none" stroke="#141b28" stroke-width="8" stroke-linecap="round"/>
+                                            <path d="M96,160 C114,152 138,146 162,144" fill="none" stroke="#1e293b" stroke-width="5.5" stroke-linecap="round"/>
+                                            <path d="M100,152 C118,145 138,141 156,139" fill="none" stroke="#475569" stroke-width="1.5" stroke-linecap="round" opacity="0.65"/>
+                                        </g>
+                                    </g>
+
+                                    <!-- ========================================== -->
+                                    <!-- 4. الصقر الشاهين الشامخ (أبيض وكحلي داكن) واقفاً على القفاز -->
+                                    <!-- ========================================== -->
+                                    <g>
+                                        <!-- حلقة البرقع الرفيعة الخلفية فوق الرأس كما في الصورة -->
+                                        <path d="M270,156 C272,148 278,148 278,156 C278,162 284,166 286,172" fill="none" stroke="#1e293b" stroke-width="1.8" stroke-linecap="round"/>
+
+                                        <!-- ذيل الصقر الرمادي السماوي المنسدل للأسفل واليمين -->
+                                        <path d="M294,232 L316,282 C319,284 324,282 323,276 L312,226 Z" fill="url(#peregrineTail)" stroke="#475569" stroke-width="1.3" stroke-linejoin="round"/>
+                                        <line x1="302" y1="238" x2="318" y2="280" stroke="#7d9ab5" stroke-width="1.3"/>
+                                        <line x1="308" y1="236" x2="321" y2="278" stroke="#7d9ab5" stroke-width="1.2"/>
+
+                                        <!-- جسم وصدر الصقر الأبيض الأنيق -->
+                                        <path d="M262,172 C256,184 256,204 268,218 C278,230 292,238 308,242 L314,218 C306,194 294,174 282,166 C274,164 266,166 262,172 Z" fill="#ffffff" stroke="#334155" stroke-width="1.4" stroke-linejoin="round"/>
+                                        <!-- تظليل ناعم رمادي سماوي على أسفل الصدر -->
+                                        <path d="M262,196 C268,214 282,228 300,236 L292,240 C276,232 264,216 259,198 Z" fill="#cbd5e1" opacity="0.75"/>
+
+                                        <!-- الخطوط والبقع الداكنة المنظمة على صدر وبطن الصقر الشاهين -->
+                                        <g fill="#1e293b">
+                                            <ellipse cx="268" cy="190" rx="1.6" ry="2.2" transform="rotate(-12 268 190)"/>
+                                            <ellipse cx="275" cy="194" rx="1.8" ry="2.4"/>
+                                            <ellipse cx="271" cy="200" rx="2" ry="1.8"/>
+                                            <ellipse cx="280" cy="202" rx="2.4" ry="1.6" transform="rotate(-18 280 202)"/>
+                                            <ellipse cx="276" cy="208" rx="2.4" ry="1.6" transform="rotate(-14 276 208)"/>
+                                            <ellipse cx="285" cy="210" rx="2.8" ry="1.7" transform="rotate(-20 285 210)"/>
+                                            <ellipse cx="281" cy="216" rx="2.8" ry="1.7" transform="rotate(-18 281 216)"/>
+                                            <ellipse cx="290" cy="218" rx="3" ry="1.7" transform="rotate(-20 290 218)"/>
+                                            <ellipse cx="286" cy="224" rx="3" ry="1.7" transform="rotate(-16 286 224)"/>
+                                            <ellipse cx="296" cy="225" rx="3.2" ry="1.8" transform="rotate(-22 296 225)"/>
+                                            <ellipse cx="293" cy="231" rx="3" ry="1.7" transform="rotate(-18 293 231)"/>
+                                            <ellipse cx="302" cy="232" rx="3.2" ry="1.8" transform="rotate(-22 302 232)"/>
+                                        </g>
+
+                                        <!-- الجناح المطوي الكحلي الداكن بطرفه المدبب الحاد -->
+                                        <path d="M282,172 C294,174 306,190 314,214 C320,232 324,248 329,264 C321,256 312,244 302,230 C292,216 282,200 278,186 C276,178 278,174 282,172 Z" fill="url(#peregrineWing)" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+                                        <!-- خطوط ريش لطيفة مائلة على الجناح -->
+                                        <g stroke="#475569" stroke-width="1.2" stroke-linecap="round" opacity="0.65">
+                                            <line x1="286" y1="186" x2="302" y2="196"/>
+                                            <line x1="290" y1="196" x2="308" y2="208"/>
+                                            <line x1="296" y1="208" x2="314" y2="222"/>
+                                            <line x1="302" y1="220" x2="320" y2="238"/>
+                                        </g>
+
+                                        <!-- رأس الصقر الشاهين بقلنسوته الداكنة وشامه المميز وعينه ومنقاره المعقوف -->
+                                        <g>
+                                            <!-- قاعدة الرأس البيضاء -->
+                                            <ellipse cx="271" cy="164" rx="12" ry="10.5" fill="#ffffff"/>
+                                            <!-- تاج الرأس الداكن والشارب المميز للصقر الشاهين (Malar Stripe) -->
+                                            <path d="M259,161 C260,153 272,151 280,157 C286,162 288,169 286,174 C280,170 274,166 268,168 L266,174 C264,174 262,170 262,166 C260,164 259,163 259,161 Z" fill="#1b2538"/>
+                                            <!-- العين الحادة اللامعة -->
+                                            <circle cx="265" cy="161" r="2.6" fill="#0f172a" stroke="#cbd5e1" stroke-width="0.9"/>
+                                            <circle cx="264.3" cy="160.3" r="0.9" fill="#ffffff"/>
+                                            <!-- المنقار الصغير المعقوف الحاد -->
+                                            <path d="M260,161 C255,161 253,164 254,168 C256,166 258,166 261,166 Z" fill="#475569" stroke="#0f172a" stroke-width="1.2" stroke-linejoin="round"/>
+                                        </g>
+
+                                        <!-- أرجل الصقر ومخالبه القابضة بثبات على أعلى قفاز الصقار -->
+                                        <g stroke="#1e293b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round">
+                                            <path d="M276,232 L272,240 L265,241 M272,240 L276,243 M284,234 L283,241 L279,243 M283,241 L289,243" fill="none" stroke="#e2e8f0" stroke-width="3"/>
+                                            <path d="M276,232 L272,240 L265,241 M272,240 L276,243 M284,234 L283,241 L279,243 M283,241 L289,243" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+
+                            <!-- وصف الصورة مع زر استماع -->
+                            <div class="text-center space-y-1">
+                                <p class="sentence-text en-text text-base sm:text-lg font-black text-emerald-800">The Traditional Sport of Falconry</p>
+                                <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-500">الصقارة: رياضة تراثية أصيلة في المملكة العربية السعودية 🇸🇦</p>
+                            </div>
+                        </div>
+
+                        <!-- شريط المفردات المفتاحية التفاعلي للقطعة -->
+                        <div class="bg-white rounded-[1.7rem] border-2 border-blue-200 p-4 shadow-sm space-y-3">
+                            <div dir="rtl" class="flex items-center justify-between gap-2 border-b border-blue-100 pb-2">
+                                <span class="text-xs sm:text-sm font-black text-blue-900 flex items-center gap-1.5">
+                                    <i class="fa-solid fa-key text-amber-500"></i>
+                                    <span>مفردات مهمة في النص (اضغط للاستماع):</span>
+                                </span>
+                            </div>
+                            <div dir="ltr" class="grid grid-cols-2 gap-2">
+                                <button type="button" id="vocab-falconry" onclick="speakVocabWord('falconry', 'Falconry.', 'vocab-falconry', '/ˈfælkənri/')" class="sentence-box tactile-btn bg-sky-50 hover:bg-blue-600 text-blue-950 hover:text-white border border-sky-200 rounded-xl px-3 py-2 text-center transition">
+                                    <span class="sentence-text en-text block text-sm sm:text-base font-black">falconry</span>
+                                    <span dir="rtl" class="block text-[11px] font-bold opacity-80">الصقارة</span>
+                                </button>
+                                <button type="button" id="vocab-hunt" onclick="speakVocabWord('hunt', 'Hunt.', 'vocab-hunt', '/hʌnt/')" class="sentence-box tactile-btn bg-rose-50 hover:bg-rose-600 text-rose-950 hover:text-white border border-rose-200 rounded-xl px-3 py-2 text-center transition">
+                                    <span class="sentence-text en-text block text-sm sm:text-base font-black">hunt</span>
+                                    <span dir="rtl" class="block text-[11px] font-bold opacity-80">يصطاد</span>
+                                </button>
+                                <button type="button" id="vocab-dive" onclick="speakVocabWord('dive', 'Dive.', 'vocab-dive', '/daɪv/')" class="sentence-box tactile-btn bg-indigo-50 hover:bg-indigo-600 text-indigo-950 hover:text-white border border-indigo-200 rounded-xl px-3 py-2 text-center transition">
+                                    <span class="sentence-text en-text block text-sm sm:text-base font-black">dive</span>
+                                    <span dir="rtl" class="block text-[11px] font-bold opacity-80">ينقضّ / يغوص جوّاً</span>
+                                </button>
+                                <button type="button" id="vocab-spot" onclick="speakVocabWord('spot', 'Spot.', 'vocab-spot', '/spɒt/')" class="sentence-box tactile-btn bg-teal-50 hover:bg-teal-600 text-teal-950 hover:text-white border border-teal-200 rounded-xl px-3 py-2 text-center transition">
+                                    <span class="sentence-text en-text block text-sm sm:text-base font-black">spot</span>
+                                    <span dir="rtl" class="block text-[11px] font-bold opacity-80">يرصد / يلمح</span>
+                                </button>
+                                <button type="button" id="vocab-talons" onclick="speakVocabWord('sharp talons', 'Sharp talons.', 'vocab-talons', '/ʃɑːrp ˈtælənz/')" class="sentence-box tactile-btn bg-amber-50 hover:bg-amber-500 text-amber-950 hover:text-white border border-amber-200 rounded-xl px-3 py-2 text-center transition">
+                                    <span class="sentence-text en-text block text-sm sm:text-base font-black">sharp talons</span>
+                                    <span dir="rtl" class="block text-[11px] font-bold opacity-80">مخالب حادة</span>
+                                </button>
+                                <button type="button" id="vocab-prey" onclick="speakVocabWord('prey', 'Prey.', 'vocab-prey', '/preɪ/')" class="sentence-box tactile-btn bg-emerald-50 hover:bg-emerald-600 text-emerald-950 hover:text-white border border-emerald-200 rounded-xl px-3 py-2 text-center transition">
+                                    <span class="sentence-text en-text block text-sm sm:text-base font-black">prey</span>
+                                    <span dir="rtl" class="block text-[11px] font-bold opacity-80">فريسة</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- القسم الثاني (تمرين 4): Read and say if the sentences are True or False. -->
+        <!-- ========================================== -->
+        <section id="true-false-section" class="storybook-card rounded-[2rem] border-2 border-indigo-200/90 overflow-hidden">
+            <!-- رأس التمرين الرابع -->
+            <div dir="ltr" class="bg-gradient-to-r from-indigo-600 via-blue-600 to-sky-600 p-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-white">
+                <div class="flex items-center gap-3 clickable-phrase" onclick="speakText('4. Read and say if the sentences are True or False.')">
+                    <span class="bg-amber-300 text-indigo-950 w-10 h-10 rounded-2xl flex items-center justify-center font-black text-xl shadow-md shrink-0 en-text">4</span>
+                    <div>
+                        <h3 class="en-text text-lg sm:text-2xl font-extrabold leading-snug">Read and say if the sentences are True or False.</h3>
+                        <span dir="rtl" class="text-xs text-sky-100 font-bold block mt-0.5">اقرأ الجمل الأربع وحدد هل هي صحيحة (<span class="en-text">T</span>) أم خاطئة (<span class="en-text">F</span>) بنفسك!</span>
+                    </div>
+                </div>
+                <div dir="rtl" class="flex flex-wrap items-center gap-2 ml-auto">
+                    <span class="bg-white/20 px-3 py-1.5 rounded-full text-xs font-black">
+                        النتيجة: <span id="tf-score-text" class="en-text text-amber-300">0 / 4</span>
+                    </span>
+                    <button type="button" onclick="playAllTrueFalseSentences()" class="tactile-btn bg-amber-300 hover:bg-amber-200 text-indigo-950 px-3.5 py-1.5 rounded-full text-xs font-black flex items-center gap-1.5 shadow-[0_3px_0_#312e81]">
+                        <i class="fa-solid fa-volume-high"></i>
+                        <span>استمع للجمل</span>
+                    </button>
+                    <button type="button" onclick="resetTrueFalse()" class="tactile-btn bg-white hover:bg-indigo-50 text-indigo-900 px-3.5 py-1.5 rounded-full text-xs font-black flex items-center gap-1.5 shadow-sm">
+                        <i class="fa-solid fa-rotate-right"></i>
+                        <span>إعادة</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- قائمة الجمل الأربع للتقييم التفاعلي (دون أي إجابة تلقائية مسبقة) -->
+            <div dir="ltr" class="p-4 sm:p-6 bg-gradient-to-b from-indigo-50/35 to-white space-y-3.5">
+
+                <!-- 1. Many people in Saudi Arabia like falconry. (True) -->
+                <div id="tf-card-1" onclick="speakTFSentence(1)" class="sentence-box clickable-phrase bg-white rounded-3xl border-2 border-indigo-200 hover:border-amber-400 p-4 shadow-sm space-y-2">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                        <div class="flex items-start sm:items-center gap-3 flex-1 min-w-0">
+                            <span class="w-9 h-9 rounded-xl bg-blue-600 text-white font-black text-lg flex items-center justify-center shadow shrink-0 en-text">1</span>
+                            <p class="sentence-text en-text text-lg sm:text-xl font-black text-slate-900 leading-snug">
+                                Many people in Saudi Arabia like falconry.
+                            </p>
+                        </div>
+                        <div onclick="event.stopPropagation()" class="flex items-center justify-center gap-2.5 shrink-0">
+                            <button type="button" id="tf-btn-1-T" onclick="checkTFAnswer(1, 'T')" class="tactile-btn en-text w-14 h-11 rounded-2xl border-2 border-emerald-300 bg-emerald-50 hover:bg-emerald-600 hover:text-white text-emerald-800 font-black text-xl shadow-[0_3px_0_#6ee7b7]">T</button>
+                            <button type="button" id="tf-btn-1-F" onclick="checkTFAnswer(1, 'F')" class="tactile-btn en-text w-14 h-11 rounded-2xl border-2 border-rose-300 bg-rose-50 hover:bg-rose-600 hover:text-white text-rose-800 font-black text-xl shadow-[0_3px_0_#fda4af]">F</button>
+                        </div>
+                    </div>
+                    <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-500 border-t border-slate-100 pt-2 text-center">كثير من الناس في المملكة العربية السعودية يحبون الصقارة.</p>
+                    <p id="tf-feedback-1" dir="rtl" class="hidden text-xs sm:text-sm font-extrabold text-center rounded-xl py-1.5 px-3"></p>
+                </div>
+
+                <!-- 2. Falcons slow down when they dive to catch an animal. (False) -->
+                <div id="tf-card-2" onclick="speakTFSentence(2)" class="sentence-box clickable-phrase bg-white rounded-3xl border-2 border-indigo-200 hover:border-amber-400 p-4 shadow-sm space-y-2">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                        <div class="flex items-start sm:items-center gap-3 flex-1 min-w-0">
+                            <span class="w-9 h-9 rounded-xl bg-sky-600 text-white font-black text-lg flex items-center justify-center shadow shrink-0 en-text">2</span>
+                            <p class="sentence-text en-text text-lg sm:text-xl font-black text-slate-900 leading-snug">
+                                Falcons slow down when they dive to catch an animal.
+                            </p>
+                        </div>
+                        <div onclick="event.stopPropagation()" class="flex items-center justify-center gap-2.5 shrink-0">
+                            <button type="button" id="tf-btn-2-T" onclick="checkTFAnswer(2, 'T')" class="tactile-btn en-text w-14 h-11 rounded-2xl border-2 border-emerald-300 bg-emerald-50 hover:bg-emerald-600 hover:text-white text-emerald-800 font-black text-xl shadow-[0_3px_0_#6ee7b7]">T</button>
+                            <button type="button" id="tf-btn-2-F" onclick="checkTFAnswer(2, 'F')" class="tactile-btn en-text w-14 h-11 rounded-2xl border-2 border-rose-300 bg-rose-50 hover:bg-rose-600 hover:text-white text-rose-800 font-black text-xl shadow-[0_3px_0_#fda4af]">F</button>
+                        </div>
+                    </div>
+                    <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-500 border-t border-slate-100 pt-2 text-center">تُبطئ الصقور سرعتها عندما تنقضّ لصيد حيوان.</p>
+                    <p id="tf-feedback-2" dir="rtl" class="hidden text-xs sm:text-sm font-extrabold text-center rounded-xl py-1.5 px-3"></p>
+                </div>
+
+                <!-- 3. Falcons can see very far. (True) -->
+                <div id="tf-card-3" onclick="speakTFSentence(3)" class="sentence-box clickable-phrase bg-white rounded-3xl border-2 border-indigo-200 hover:border-amber-400 p-4 shadow-sm space-y-2">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                        <div class="flex items-start sm:items-center gap-3 flex-1 min-w-0">
+                            <span class="w-9 h-9 rounded-xl bg-teal-600 text-white font-black text-lg flex items-center justify-center shadow shrink-0 en-text">3</span>
+                            <p class="sentence-text en-text text-lg sm:text-xl font-black text-slate-900 leading-snug">
+                                Falcons can see very far.
+                            </p>
+                        </div>
+                        <div onclick="event.stopPropagation()" class="flex items-center justify-center gap-2.5 shrink-0">
+                            <button type="button" id="tf-btn-3-T" onclick="checkTFAnswer(3, 'T')" class="tactile-btn en-text w-14 h-11 rounded-2xl border-2 border-emerald-300 bg-emerald-50 hover:bg-emerald-600 hover:text-white text-emerald-800 font-black text-xl shadow-[0_3px_0_#6ee7b7]">T</button>
+                            <button type="button" id="tf-btn-3-F" onclick="checkTFAnswer(3, 'F')" class="tactile-btn en-text w-14 h-11 rounded-2xl border-2 border-rose-300 bg-rose-50 hover:bg-rose-600 hover:text-white text-rose-800 font-black text-xl shadow-[0_3px_0_#fda4af]">F</button>
+                        </div>
+                    </div>
+                    <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-500 border-t border-slate-100 pt-2 text-center">تستطيع الصقور أن ترى لمسافات بعيدة جداً.</p>
+                    <p id="tf-feedback-3" dir="rtl" class="hidden text-xs sm:text-sm font-extrabold text-center rounded-xl py-1.5 px-3"></p>
+                </div>
+
+                <!-- 4. Falcons have soft talons. (False) -->
+                <div id="tf-card-4" onclick="speakTFSentence(4)" class="sentence-box clickable-phrase bg-white rounded-3xl border-2 border-indigo-200 hover:border-amber-400 p-4 shadow-sm space-y-2">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                        <div class="flex items-start sm:items-center gap-3 flex-1 min-w-0">
+                            <span class="w-9 h-9 rounded-xl bg-amber-500 text-white font-black text-lg flex items-center justify-center shadow shrink-0 en-text">4</span>
+                            <p class="sentence-text en-text text-lg sm:text-xl font-black text-slate-900 leading-snug">
+                                Falcons have soft talons.
+                            </p>
+                        </div>
+                        <div onclick="event.stopPropagation()" class="flex items-center justify-center gap-2.5 shrink-0">
+                            <button type="button" id="tf-btn-4-T" onclick="checkTFAnswer(4, 'T')" class="tactile-btn en-text w-14 h-11 rounded-2xl border-2 border-emerald-300 bg-emerald-50 hover:bg-emerald-600 hover:text-white text-emerald-800 font-black text-xl shadow-[0_3px_0_#6ee7b7]">T</button>
+                            <button type="button" id="tf-btn-4-F" onclick="checkTFAnswer(4, 'F')" class="tactile-btn en-text w-14 h-11 rounded-2xl border-2 border-rose-300 bg-rose-50 hover:bg-rose-600 hover:text-white text-rose-800 font-black text-xl shadow-[0_3px_0_#fda4af]">F</button>
+                        </div>
+                    </div>
+                    <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-500 border-t border-slate-100 pt-2 text-center">لدى الصقور مخالب ناعمة.</p>
+                    <p id="tf-feedback-4" dir="rtl" class="hidden text-xs sm:text-sm font-extrabold text-center rounded-xl py-1.5 px-3"></p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- القسم الثالث: I Can ... (أهداف الوحدة GOAL 21 & GOAL 22 — متوسّطة ودون قراءة صوتية) -->
+        <!-- ========================================== -->
+        <section class="storybook-card rounded-[2rem] border-2 border-amber-300/90 overflow-hidden">
+            <div dir="ltr" class="bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 p-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-white">
+                <div class="flex items-center gap-3">
+                    <span class="w-11 h-11 rounded-2xl bg-yellow-300 text-amber-950 flex items-center justify-center font-black text-2xl shadow-md shrink-0">
+                        <i class="fa-solid fa-star"></i>
+                    </span>
+                    <div>
+                        <h3 class="en-text text-2xl sm:text-3xl font-black tracking-wide">I Can ...</h3>
+                        <span dir="rtl" class="text-xs text-amber-100 font-bold block">تقييم ذاتي للطالب • ضع علامة (✓) بعد إتقان كل هدف</span>
+                    </div>
+                </div>
+            </div>
+
+            <div dir="ltr" class="p-5 sm:p-6 bg-gradient-to-b from-amber-50/55 to-white space-y-4">
+                <!-- GOAL 21 -->
+                <div id="goal-card-21" class="bg-white border-2 border-amber-200 rounded-2xl p-4 sm:px-5 flex items-center justify-between gap-4 shadow-sm">
+                    <div class="space-y-1 flex-1 text-center">
+                        <p class="en-text text-lg sm:text-xl font-extrabold text-slate-900 text-center">
+                            • read and write a new <span class="italic text-blue-700">More and Most</span> chant by myself.
+                        </p>
+                        <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-500 text-center">أستطيع قراءة وكتابة أنشودة جديدة لـ (<span class="en-text">More and Most</span>) بنفسي.</p>
+                    </div>
+                    <button type="button" id="goal-btn-21" onclick="toggleGoal(21)" class="tactile-btn flex flex-col items-center justify-center w-20 h-16 rounded-2xl border-2 border-indigo-400 bg-indigo-50 hover:bg-indigo-100 text-indigo-900 shrink-0 shadow-sm overflow-hidden" title="حدد عند إتقان الهدف 21">
+                        <span id="goal-check-21" class="flex-1 flex items-center justify-center text-2xl text-slate-300 font-black">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+                        <span class="w-full bg-indigo-700 text-white text-[10px] font-black py-0.5 text-center en-text">GOAL 21</span>
+                    </button>
+                </div>
+
+                <!-- GOAL 22 -->
+                <div id="goal-card-22" class="bg-white border-2 border-amber-200 rounded-2xl p-4 sm:px-5 flex items-center justify-between gap-4 shadow-sm">
+                    <div class="space-y-1 flex-1 text-center">
+                        <p class="en-text text-lg sm:text-xl font-extrabold text-slate-900 text-center">
+                            • read and talk about a <span class="text-emerald-700">traditional sport</span>.
+                        </p>
+                        <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-500 text-center">أستطيع القراءة والتحدث عن رياضة تقليدية تراثية.</p>
+                    </div>
+                    <button type="button" id="goal-btn-22" onclick="toggleGoal(22)" class="tactile-btn flex flex-col items-center justify-center w-20 h-16 rounded-2xl border-2 border-indigo-400 bg-indigo-50 hover:bg-indigo-100 text-indigo-900 shrink-0 shadow-sm overflow-hidden" title="حدد عند إتقان الهدف 22">
+                        <span id="goal-check-22" class="flex-1 flex items-center justify-center text-2xl text-slate-300 font-black">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+                        <span class="w-full bg-indigo-700 text-white text-[10px] font-black py-0.5 text-center en-text">GOAL 22</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- شارة رقم الصفحة والوحدة: UNIT 3 • PAGE 23 + Now go to page 54 -->
+        <!-- ========================================== -->
+        <div class="flex flex-wrap items-center justify-center gap-4 pt-1">
+            <div dir="ltr" onclick="speakText('Unit 3, Page 23. Challenge Time!')" title="اضغط للاستماع لرقم الصفحة" class="clickable-phrase bg-[#fffbeb] border-2 border-amber-200 rounded-3xl p-3.5 sm:px-7 shadow-md inline-flex items-center gap-4">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-blue-700 via-sky-600 to-emerald-600 text-white font-black text-2xl flex items-center justify-center shadow-md shrink-0 en-text">
+                    23
+                </div>
+                <div class="text-left">
+                    <div class="en-text text-lg sm:text-xl font-black text-blue-900 tracking-wide flex items-center gap-1.5">
+                        <span>UNIT 3</span>
+                        <span class="text-blue-500">•</span>
+                        <span>PAGE <span class="text-blue-600">23</span></span>
+                    </div>
+                    <p dir="rtl" class="text-xs sm:text-sm font-bold text-amber-800 mt-0.5 flex items-center gap-1.5">
+                        <i class="fa-solid fa-book-open text-blue-600"></i>
+                        <span>صفحة ٢٣ • كتاب الطالب</span>
+                    </p>
+                </div>
+            </div>
+
+            <div dir="ltr" onclick="speakText('Now go to page 54.')" class="clickable-phrase bg-gradient-to-r from-blue-600 to-sky-600 text-white rounded-full px-5 py-3 shadow-md inline-flex items-center gap-2.5 border-2 border-blue-200">
+                <i class="fa-solid fa-arrow-right-long text-amber-300"></i>
+                <span class="en-text font-black text-sm sm:text-base">Now go to page 54</span>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- تذييل تعليمي -->
+    <footer class="max-w-7xl mx-auto px-4 pt-8 pb-4 text-center">
+        <div class="bg-white/90 border border-blue-200/80 rounded-2xl py-3 px-6 inline-flex flex-wrap items-center justify-center gap-3 shadow-sm text-xs sm:text-sm text-slate-600">
+            <span class="en-text font-extrabold text-blue-700 tracking-wide">LANGUA LEARN</span>
+            <span class="text-slate-300">•</span>
+            <span class="font-bold text-slate-700">جميع الحقوق محفوظة للأستاذ: ماجد سعد السويهري</span>
+        </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- البرمجة التفاعلية ونظام الصوت التعليمي الهادئ -->
+    <!-- ========================================== -->
+    <script>
+        // ==========================================
+        // بيانات نص القراءة (التمرين 3) وجمل صح وخطأ (التمرين 4)
+        // ==========================================
+        const falconrySentences = {
+            1: 'Falconry is a popular sport in the Kingdom of Saudi Arabia.',
+            2: 'Many people have falcons that are trained to hunt other birds and animals.',
+            3: 'Falcons are very strong birds.',
+            4: 'They can fly fast and dive even faster.',
+            5: 'They see very far, so they can spot animals that are kilometers away.',
+            6: 'They have very sharp talons that they use to attack and catch their prey.',
+            7: 'They are amazing to watch!'
+        };
+
+        const tfConfig = {
+            1: {
+                text: 'Many people in Saudi Arabia like falconry.',
+                correct: 'T',
+                okMsg: 'أحسنت! الجملة صحيحة (True) — الصقارة رياضة شعبية يحبها كثير من الناس في المملكة. ⭐',
+                hintMsg: 'ارجع للفقرة الأولى: هل الصقارة رياضة شعبية في المملكة العربية السعودية؟ جرّب مجدداً!'
+            },
+            2: {
+                text: 'Falcons slow down when they dive to catch an animal.',
+                correct: 'F',
+                okMsg: 'رائع! الجملة خاطئة (False) — الصقور لا تبطئ، بل تنقضّ بسرعة أكبر (dive even faster)! ⭐',
+                hintMsg: 'راجع السطر الثاني في الفقرة الثانية: "They can fly fast and dive even faster" — حاول مجدداً!'
+            },
+            3: {
+                text: 'Falcons can see very far.',
+                correct: 'T',
+                okMsg: 'ممتاز! الجملة صحيحة (True) — تستطيع الصقور رؤية الحيوانات على بُعد كيلومترات! ⭐',
+                hintMsg: 'راجع الفقرة الثانية: "They see very far" — جرّب الاختيار الآخر!'
+            },
+            4: {
+                text: 'Falcons have soft talons.',
+                correct: 'F',
+                okMsg: 'مذهل! الجملة خاطئة (False) — الصقور لديها مخالب حادة جداً (very sharp talons) وليست ناعمة! ⭐',
+                hintMsg: 'راجع الفقرة الثانية: "They have very sharp talons" — جرّب الاختيار الآخر!'
+            }
+        };
+
+        const solvedTF = new Set();
+
+        // ==========================================
+        // نظام النجوم والمؤثرات التشجيعية اللطيفة
+        // ==========================================
+        const completedTasks = new Set();
+        const TOTAL_TASKS = 13; // 7 جمل قراءة + 4 أسئلة صح وخطأ + هدفان (GOAL 21 & GOAL 22)
+
+        function markTaskCompleted(taskKey) {
+            const wasNew = !completedTasks.has(taskKey);
+            completedTasks.add(taskKey);
+            updateStarsUI();
+            if (wasNew && completedTasks.size === TOTAL_TASKS) {
+                launchConfetti(52);
+                playCelebrationChime(true);
+                showToast('رائع يا بطل! أتممت صفحة الصقارة بالكامل وحصلت على 13/13 نجمة! 🌟');
+            } else if (wasNew) {
+                playCelebrationChime(false);
+            }
+        }
+
+        function removeTaskCompleted(taskKey) {
+            completedTasks.delete(taskKey);
+            updateStarsUI();
+        }
+
+        function updateStarsUI() {
+            const scoreEl = document.getElementById('stars-score-text');
+            const barEl = document.getElementById('stars-progress-bar');
+            const pillEl = document.getElementById('star-progress-pill');
+            const count = completedTasks.size;
+            if (scoreEl) scoreEl.textContent = `${count} / ${TOTAL_TASKS}`;
+            if (barEl) barEl.style.width = `${Math.round((count / TOTAL_TASKS) * 100)}%`;
+            if (pillEl) {
+                pillEl.classList.remove('pop-success');
+                void pillEl.offsetWidth;
+                pillEl.classList.add('pop-success');
+            }
+        }
+
+        let audioCtx = null;
+        function playCelebrationChime(isGrand = false) {
+            try {
+                const Ctx = window.AudioContext || window.webkitAudioContext;
+                if (!Ctx) return;
+                if (!audioCtx) audioCtx = new Ctx();
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+
+                const notes = isGrand ? [523.25, 659.25, 783.99, 1046.5] : [587.33, 880];
+                const now = audioCtx.currentTime;
+                notes.forEach((freq, idx) => {
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(freq, now + idx * 0.08);
+                    gain.gain.setValueAtTime(0.001, now + idx * 0.08);
+                    gain.gain.exponentialRampToValueAtTime(0.08, now + idx * 0.08 + 0.02);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.08 + 0.28);
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+                    osc.start(now + idx * 0.08);
+                    osc.stop(now + idx * 0.08 + 0.3);
+                });
+            } catch (e) {}
+        }
+
+        function playGentleTryAgainTone() {
+            try {
+                const Ctx = window.AudioContext || window.webkitAudioContext;
+                if (!Ctx) return;
+                if (!audioCtx) audioCtx = new Ctx();
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+
+                const now = audioCtx.currentTime;
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(280, now);
+                osc.frequency.exponentialRampToValueAtTime(210, now + 0.18);
+                gain.gain.setValueAtTime(0.06, now);
+                gain.gain.exponentialRampToValueAtTime(0.001, now + 0.2);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start(now);
+                osc.stop(now + 0.22);
+            } catch (e) {}
+        }
+
+        function launchConfetti(count = 26) {
+            const colors = ['#2563eb', '#10b981', '#f59e0b', '#e11d48', '#a855f7', '#facc15'];
+            for (let i = 0; i < count; i++) {
+                const piece = document.createElement('div');
+                piece.className = 'confetti-piece';
+                piece.style.left = `${Math.random() * 100}vw`;
+                piece.style.backgroundColor = colors[i % colors.length];
+                piece.style.animationDelay = `${Math.random() * 0.5}s`;
+                piece.style.animationDuration = `${1.9 + Math.random() * 1.2}s`;
+                document.body.appendChild(piece);
+                setTimeout(() => piece.remove(), 3400);
+            }
+        }
+
+        // ==========================================
+        // التمرين 3: تشغيل جمل وفقرات نص الصقارة
+        // ==========================================
+        function speakReadingSentence(num) {
+            const text = falconrySentences[num];
+            if (!text) return;
+            markTaskCompleted(`read-${num}`);
+            speakText(text, null, false, `read-s-${num}`);
+        }
+
+        async function playParagraph(pNum) {
+            const ids = pNum === 1 ? [1, 2] : [3, 4, 5, 6, 7];
+            const seq = ids.map(n => ({
+                text: falconrySentences[n],
+                cardId: `read-s-${n}`,
+                taskKey: `read-${n}`
+            }));
+            await playSpeechSequence(seq);
+        }
+
+        async function playFullFalconryPassage() {
+            const seq = [
+                { text: 'The Traditional Sport of Falconry.', cardId: 'falconry-scene-card' },
+                ...[1, 2, 3, 4, 5, 6, 7].map(n => ({
+                    text: falconrySentences[n],
+                    cardId: `read-s-${n}`,
+                    taskKey: `read-${n}`
+                }))
+            ];
+            await playSpeechSequence(seq);
+        }
+
+        function scrollToTrueFalse() {
+            const sec = document.getElementById('true-false-section');
+            if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        // ==========================================
+        // التمرين 4: تقييم صح أم خطأ (True / False) دون إجابة تلقائية
+        // ==========================================
+        function speakTFSentence(num) {
+            const item = tfConfig[num];
+            if (!item) return;
+            speakText(item.text, null, false, `tf-card-${num}`);
+        }
+
+        async function playAllTrueFalseSentences() {
+            const seq = [1, 2, 3, 4].map(n => ({
+                text: `${n}. ${tfConfig[n].text}`,
+                cardId: `tf-card-${n}`
+            }));
+            await playSpeechSequence(seq);
+        }
+
+        function checkTFAnswer(num, chosen) {
+            const item = tfConfig[num];
+            const card = document.getElementById(`tf-card-${num}`);
+            const btnT = document.getElementById(`tf-btn-${num}-T`);
+            const btnF = document.getElementById(`tf-btn-${num}-F`);
+            const fbEl = document.getElementById(`tf-feedback-${num}`);
+            if (!item || !card) return;
+
+            card.classList.remove('shake', 'pop-success');
+
+            if (chosen === item.correct) {
+                solvedTF.add(num);
+                card.classList.remove('border-indigo-200');
+                card.classList.add('border-emerald-400', 'bg-emerald-50/45', 'pop-success');
+
+                if (item.correct === 'T') {
+                    if (btnT) btnT.className = 'en-text w-14 h-11 rounded-2xl bg-emerald-600 text-white font-black text-xl shadow-md flex items-center justify-center';
+                    if (btnF) btnF.className = 'en-text w-14 h-11 rounded-2xl border-2 border-slate-200 bg-slate-100 text-slate-400 font-black text-xl opacity-50 cursor-default';
+                } else {
+                    if (btnF) btnF.className = 'en-text w-14 h-11 rounded-2xl bg-rose-600 text-white font-black text-xl shadow-md flex items-center justify-center';
+                    if (btnT) btnT.className = 'en-text w-14 h-11 rounded-2xl border-2 border-slate-200 bg-slate-100 text-slate-400 font-black text-xl opacity-50 cursor-default';
+                }
+
+                if (fbEl) {
+                    fbEl.textContent = item.okMsg;
+                    fbEl.className = 'text-xs sm:text-sm font-extrabold text-center rounded-xl py-1.5 px-3 bg-emerald-100 text-emerald-800 border border-emerald-200';
+                }
+
+                const scoreEl = document.getElementById('tf-score-text');
+                if (scoreEl) scoreEl.textContent = `${solvedTF.size} / 4`;
+
+                markTaskCompleted(`tf-${num}`);
+                const spokenWord = item.correct === 'T' ? 'True' : 'False';
+                speakText(`Correct! That is ${spokenWord}!`, null, false, `tf-card-${num}`);
+                showToast(item.okMsg);
+            } else {
+                playGentleTryAgainTone();
+                void card.offsetWidth;
+                card.classList.add('shake');
+                if (fbEl) {
+                    fbEl.textContent = item.hintMsg;
+                    fbEl.className = 'text-xs sm:text-sm font-extrabold text-center rounded-xl py-1.5 px-3 bg-amber-100 text-amber-900 border border-amber-200';
+                }
+                speakText('Try again! Read the passage carefully.');
+                showToast(item.hintMsg);
+            }
+        }
+
+        function resetTrueFalse() {
+            stopAudio();
+            [1, 2, 3, 4].forEach(n => {
+                solvedTF.delete(n);
+                removeTaskCompleted(`tf-${n}`);
+                const card = document.getElementById(`tf-card-${n}`);
+                const btnT = document.getElementById(`tf-btn-${n}-T`);
+                const btnF = document.getElementById(`tf-btn-${n}-F`);
+                const fbEl = document.getElementById(`tf-feedback-${n}`);
+                if (card) {
+                    card.classList.remove('border-emerald-400', 'bg-emerald-50/45', 'pop-success', 'shake');
+                    card.classList.add('border-indigo-200');
+                }
+                if (btnT) btnT.className = 'tactile-btn en-text w-14 h-11 rounded-2xl border-2 border-emerald-300 bg-emerald-50 hover:bg-emerald-600 hover:text-white text-emerald-800 font-black text-xl shadow-[0_3px_0_#6ee7b7]';
+                if (btnF) btnF.className = 'tactile-btn en-text w-14 h-11 rounded-2xl border-2 border-rose-300 bg-rose-50 hover:bg-rose-600 hover:text-white text-rose-800 font-black text-xl shadow-[0_3px_0_#fda4af]';
+                if (fbEl) fbEl.className = 'hidden text-xs sm:text-sm font-extrabold text-center rounded-xl py-1.5 px-3';
+            });
+            const scoreEl = document.getElementById('tf-score-text');
+            if (scoreEl) scoreEl.textContent = '0 / 4';
+            showToast('تمت إعادة أسئلة صح أم خطأ للتدريب من جديد!');
+        }
+
+        // ==========================================
+        // قسم I Can ... (GOAL 21 & GOAL 22 — بدون قراءة صوتية)
+        // ==========================================
+        const completedGoals = new Set();
+
+        function toggleGoal(goalNum) {
+            const card = document.getElementById(`goal-card-${goalNum}`);
+            const btn = document.getElementById(`goal-btn-${goalNum}`);
+            const check = document.getElementById(`goal-check-${goalNum}`);
+
+            if (completedGoals.has(goalNum)) {
+                completedGoals.delete(goalNum);
+                removeTaskCompleted(`goal-${goalNum}`);
+                if (card) {
+                    card.classList.remove('border-emerald-400', 'bg-emerald-50/50', 'pop-success');
+                    card.classList.add('border-amber-200');
+                }
+                if (btn) {
+                    btn.classList.remove('border-emerald-500', 'bg-emerald-100');
+                    btn.classList.add('border-indigo-400', 'bg-indigo-50');
+                }
+                if (check) {
+                    check.classList.remove('text-emerald-600');
+                    check.classList.add('text-slate-300');
+                }
+            } else {
+                completedGoals.add(goalNum);
+                markTaskCompleted(`goal-${goalNum}`);
+                if (card) {
+                    card.classList.remove('border-amber-200');
+                    card.classList.add('border-emerald-400', 'bg-emerald-50/50', 'pop-success');
+                }
+                if (btn) {
+                    btn.classList.remove('border-indigo-400', 'bg-indigo-50');
+                    btn.classList.add('border-emerald-500', 'bg-emerald-100');
+                }
+                if (check) {
+                    check.classList.remove('text-slate-300');
+                    check.classList.add('text-emerald-600');
+                }
+                showToast(`ممتاز! تم إتقان الهدف رقم ${goalNum} (GOAL ${goalNum})! ⭐`);
+            }
+        }
+
+        // ==========================================
+        // نظام الصوت التعليمي الهادئ للمعلمة (مطابق 100% للملفات السابقة)
+        // ==========================================
+        let preferMaleTeacher = false;
+        let isSlowTrainingMode = false;
+        let isSequencePlaying = false;
+        let activeTimeouts = [];
+        let speechSessionCounter = 0;
+
+        function getCurrentSpeechRate() {
+            return isSlowTrainingMode ? 0.65 : 0.76;
+        }
+
+        function showLiveReadingToast(txt) {
+            const toast = document.getElementById('liveReadingToast');
+            const wordEl = document.getElementById('toastWord');
+            const rateEl = document.getElementById('toastRateLabel');
+            if (rateEl) rateEl.innerText = `Calm Educational Voice (${getCurrentSpeechRate()}x):`;
+            if (wordEl) wordEl.innerText = txt;
+            if (toast) {
+                toast.classList.remove('opacity-0', 'translate-y-8');
+                toast.classList.add('opacity-100', 'translate-y-0');
+            }
+        }
+
+        function hideLiveReadingToast() {
+            const toast = document.getElementById('liveReadingToast');
+            if (toast) {
+                toast.classList.add('opacity-0', 'translate-y-8');
+                toast.classList.remove('opacity-100', 'translate-y-0');
+            }
+        }
+
+        function toggleSpeechSpeed() {
+            isSlowTrainingMode = !isSlowTrainingMode;
+            const speedLabel = document.getElementById('speed-label');
+            if (speedLabel) {
+                speedLabel.textContent = isSlowTrainingMode ? 'بطيء جداً (0.65x)' : 'هادئ (0.76x)';
+            }
+            showToast(isSlowTrainingMode ? 'تم تفعيل النطق البطيء جداً للتدريب!' : 'تم تفعيل الصوت التعليمي الهادئ (0.76x)!');
+        }
+
+        function changeTeacherVoice(voiceMode) {
+            preferMaleTeacher = (voiceMode === 'calm-male');
+            stopAudio();
+            speakText("Hello! Let's read about the traditional sport of falconry.");
+            showToast(preferMaleTeacher ? 'تم تفعيل صوت المعلم الهادئ' : 'تم تفعيل صوت المعلمة الهادئة');
+        }
+
+        function findCalmEducationalVoice(voicesList, preferMale = false) {
+            if (!voicesList || voicesList.length === 0) return null;
+            const enVoices = voicesList.filter(v => v.lang && v.lang.toLowerCase().startsWith('en'));
+            const pool = enVoices.length > 0 ? enVoices : voicesList;
+
+            const femalePriority = [
+                'emma online (natural)',
+                'ava online (natural)',
+                'jenny online (natural)',
+                'aria online (natural)',
+                'michelle online (natural)',
+                'ana online (natural)',
+                'clara online (natural)',
+                'sonia online (natural)',
+                'google uk english female',
+                'google us english',
+                'samantha',
+                'karen',
+                'moira',
+                'tessa'
+            ];
+
+            const malePriority = [
+                'william multilingual',
+                'william online (natural)',
+                'andrew online (natural)',
+                'liam online (natural)',
+                'ryan online (natural)',
+                'daniel',
+                'david',
+                'mark'
+            ];
+
+            const listToCheck = preferMale ? [...malePriority, ...femalePriority] : [...femalePriority, ...malePriority];
+            for (const key of listToCheck) {
+                const match = pool.find(v => v.name.toLowerCase().includes(key));
+                if (match) return match;
+            }
+            return pool[0] || null;
+        }
+
+        function setSpeakingUI(isSpeaking) {
+            const pulse = document.getElementById('teacher-pulse');
+            const stopBtn = document.getElementById('stop-audio-btn');
+            if (isSpeaking) {
+                if (pulse) pulse.classList.remove('hidden');
+                if (stopBtn) stopBtn.classList.remove('hidden');
+            } else {
+                if (pulse) pulse.classList.add('hidden');
+                if (stopBtn) stopBtn.classList.add('hidden');
+            }
+        }
+
+        function clearHighlights() {
+            document.querySelectorAll('.active-reading-box').forEach(el => {
+                el.classList.remove('active-reading-box');
+            });
+            document.querySelectorAll('.active-reading-text').forEach(el => {
+                el.classList.remove('active-reading-text');
+            });
+        }
+
+        function highlightCardById(cardId) {
+            clearHighlights();
+            if (!cardId) return;
+            const el = document.getElementById(cardId);
+            if (!el) return;
+            el.classList.add('active-reading-box');
+            const innerText = el.querySelector('.sentence-text');
+            if (innerText) innerText.classList.add('active-reading-text');
+            el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        function stopAudio() {
+            isSequencePlaying = false;
+            speechSessionCounter++;
+            activeTimeouts.forEach(t => {
+                clearTimeout(t);
+                clearInterval(t);
+            });
+            activeTimeouts = [];
+
+            if ('speechSynthesis' in window) {
+                try {
+                    if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+                        window.speechSynthesis.cancel();
+                    }
+                } catch (e) {}
+            }
+            clearHighlights();
+            hideLiveReadingToast();
+            setSpeakingUI(false);
+        }
+
+        // تنشيط قناة الصوت بصمت تام قبل النطق لمنع اقتصاص الحرف الأول في الكلمات القصيرة مثل (hunt)
+        function warmUpAudioChannel() {
+            try {
+                const Ctx = window.AudioContext || window.webkitAudioContext;
+                if (!Ctx) return;
+                if (!audioCtx) audioCtx = new Ctx();
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                gain.gain.setValueAtTime(0.00001, audioCtx.currentTime);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + 0.08);
+            } catch (e) {}
+        }
+
+        // نطق دقيق وواضح للمفردات المفردة مع ضبط الإيقاع والنبرة وتجنب تشويه الحروف القصيرة
+        function speakVocabWord(displayWord, spokenText, cardId = null, ipa = '') {
+            const label = ipa ? `${displayWord}  ${ipa}` : displayWord;
+            const vocabRate = isSlowTrainingMode ? 0.72 : 0.84;
+            const vocabPitch = preferMaleTeacher ? 0.96 : 1.0;
+            return speakText(spokenText, null, false, cardId, {
+                displayLabel: label,
+                rateOverride: vocabRate,
+                pitchOverride: vocabPitch
+            });
+        }
+
+        function speakText(text, btnElement = null, keepSequenceState = false, highlightCardId = null, options = null) {
+            return new Promise((resolve) => {
+                try {
+                    let needsCancelDelay = false;
+                    if (!keepSequenceState) {
+                        if ('speechSynthesis' in window && (window.speechSynthesis.speaking || window.speechSynthesis.pending)) {
+                            needsCancelDelay = true;
+                        }
+                        stopAudio();
+                    }
+
+                    warmUpAudioChannel();
+
+                    const mySession = speechSessionCounter;
+                    const rate = (options && options.rateOverride) ? options.rateOverride : getCurrentSpeechRate();
+                    const pitch = (options && options.pitchOverride) ? options.pitchOverride : (preferMaleTeacher ? 0.94 : 1.04);
+                    const toastText = (options && options.displayLabel) ? options.displayLabel : text;
+
+                    if (highlightCardId) {
+                        highlightCardById(highlightCardId);
+                    } else {
+                        clearHighlights();
+                    }
+                    showLiveReadingToast(toastText);
+                    setSpeakingUI(true);
+
+                    let finished = false;
+                    let safetyTimer = null;
+                    const finishOnce = () => {
+                        if (finished) return;
+                        finished = true;
+                        if (safetyTimer) clearTimeout(safetyTimer);
+                        if (!keepSequenceState && mySession === speechSessionCounter) {
+                            clearHighlights();
+                            hideLiveReadingToast();
+                            setSpeakingUI(false);
+                        }
+                        resolve();
+                    };
+
+                    const words = text.trim().split(/\s+/).filter(Boolean).length;
+                    const safetyMs = Math.max(2200, Math.round((words / rate) * 760) + 1900);
+                    safetyTimer = setTimeout(finishOnce, safetyMs);
+                    activeTimeouts.push(safetyTimer);
+
+                    if (!('speechSynthesis' in window)) {
+                        return;
+                    }
+
+                    const startDelay = needsCancelDelay ? 130 : 65;
+                    const startTimer = setTimeout(() => {
+                        if (mySession !== speechSessionCounter || finished) return;
+                        try {
+                            const voices = window.speechSynthesis.getVoices();
+                            const chosenVoice = findCalmEducationalVoice(voices, preferMaleTeacher);
+
+                            const utterance = new SpeechSynthesisUtterance(text);
+                            window.activeUtteranceRef = utterance;
+                            if (chosenVoice) {
+                                utterance.voice = chosenVoice;
+                                utterance.lang = chosenVoice.lang || 'en-US';
+                            } else {
+                                utterance.lang = 'en-US';
+                            }
+                            utterance.rate = rate;
+                            utterance.pitch = pitch;
+                            utterance.volume = 1.0;
+
+                            utterance.onend = finishOnce;
+                            utterance.onerror = (err) => {
+                                if (err && (err.error === 'canceled' || err.error === 'interrupted')) return;
+                                finishOnce();
+                            };
+
+                            window.speechSynthesis.speak(utterance);
+                        } catch (e) {
+                            finishOnce();
+                        }
+                    }, startDelay);
+                    activeTimeouts.push(startTimer);
+                } catch (err) {
+                    resolve();
+                }
+            });
+        }
+
+        async function playSpeechSequence(list) {
+            stopAudio();
+            isSequencePlaying = true;
+            const mySession = speechSessionCounter;
+
+            try {
+                for (let i = 0; i < list.length; i++) {
+                    if (!isSequencePlaying || mySession !== speechSessionCounter) break;
+                    const item = list[i];
+                    if (item.taskKey) markTaskCompleted(item.taskKey);
+                    await speakText(item.text, null, true, item.cardId);
+                    if (!isSequencePlaying || mySession !== speechSessionCounter) break;
+                    if (i < list.length - 1) {
+                        await new Promise(res => {
+                            const t = setTimeout(res, 450);
+                            activeTimeouts.push(t);
+                        });
+                    }
+                }
+            } finally {
+                if (mySession === speechSessionCounter) {
+                    isSequencePlaying = false;
+                    clearHighlights();
+                    hideLiveReadingToast();
+                    setSpeakingUI(false);
+                }
+            }
+        }
+
+        let toastTimer = null;
+        function showToast(message) {
+            const toast = document.getElementById('toast-message');
+            const toastText = document.getElementById('toast-text');
+            if (!toast || !toastText) return;
+
+            toastText.textContent = message;
+            toast.classList.remove('hidden');
+
+            if (toastTimer) clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3500);
+        }
+
+        window.onload = function () {
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.getVoices();
+                    window.speechSynthesis.onvoiceschanged = () => {
+                        window.speechSynthesis.getVoices();
+                    };
+                } catch (e) {}
+            }
+        };
+    </script>
+</body>
+</html>
